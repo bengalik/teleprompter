@@ -143,7 +143,7 @@
     <textarea id="script" spellcheck="false" aria-label="Script text"></textarea>
     <div class="row">
       <button id="start" class="primary" type="button">Start prompter</button>
-      <label for="episode" class="pick">Load <select id="episode"><option value="1">Episode 1</option><option value="2">Episode 2</option><option value="3">Episode 3</option><option value="4">Episode 4</option><option value="5">Episode 5</option><option value="6">Episode 6</option><option value="7">Episode 7</option><option value="8">Episode 8</option><option value="9">Episode 9</option></select></label>
+      <label for="episode" class="pick">Load <select id="episode"><option value="1">Episode 1</option><option value="2">Episode 2</option><option value="3">Episode 3</option><option value="4">Episode 4</option><option value="5">Episode 5</option><option value="6">Episode 6</option><option value="7">Episode 7</option><option value="8">Episode 8</option><option value="9">Episode 9</option><option value="10">Episode 10</option></select></label>
       <button id="reset-script" type="button">Load script</button>
     </div>
     <div class="modes">
@@ -359,7 +359,26 @@
     "Next time, we turn to what the controls control, starting with Lutron window coverings.",
     "I'll see you then."
   ].join("\n\n");
-  var SCRIPTS = { "1": DEFAULT, "2": EP2, "3": EP3, "4": EP4, "5": EP5, "6": EP6, "7": EP7, "8": EP8, "9": EP9 };
+  var EP10 = [
+    "True or false: wireless shades do not need any wires?\u200b False – mostly.\u200b To see why, we need to separate two choices that people tend to treat as one.",
+    "I'm Ben from Marina Continental Light and Shade, and this is Episode 10 of Lutron, Explained.\u200b Last time, we completed the five elements of the control system.\u200b Now we turn to what the controls control, starting with Lutron window coverings.",
+    "Most window covering projects start with the look.\u200b A designer or homeowner chooses the treatment: roller shades, Roman shades, honeycomb shades, drapery, horizontal sheer blinds, tensioned shades, or wood blinds.\u200b Lutron offers these various treatments under three families: Triathlon, Sivoia QS, and Palladiom.\u200b Roller shades come from all three families, and roller shades are the most popular treatment today.\u200b The other treatments are spread across the brands.\u200b Honeycomb, for example, is only Triathlon.\u200b So, the treatment you choose usually decides the family, and the family decides which power and control options exist.",
+    "One more thing about that choice.\u200b Lutron window coverings are a walled garden.\u200b They are controlled only by a Lutron control system, and a Lutron control system natively controls only Lutron window coverings.\u200b So, choosing Lutron shades means choosing a Lutron control system, and the other way around.",
+    "Every automated shade needs two things: power to run the shade, and a control link so it can receive commands.\u200b Those are two separate choices.\u200b Power comes from batteries or from low voltage wiring.\u200b The control link is either wired or wireless.",
+    "HERE is where people get tripped up.\u200b Wireless describes only the control.\u200b A wireless shade that is not battery powered still needs a power cable at the shade.\u200b What wireless saves is the control wiring.\u200b Only battery powered shades need no wiring at all.",
+    "That makes batteries tempting, especially when the walls are finished.\u200b But I treat batteries as a last resort.\u200b When the batteries run low on one shade, you should replace the batteries in all of them, or you will be chasing them one at a time.\u200b One of my customers has 44 battery powered Palladiom shades, averaging six D batteries each.\u200b That is about 264 batteries for the complete replacement.",
+    "So, the real question is how much wall the homeowner is willing to open.\u200b In a new build, or a remodel where walls are already open for other reasons, it only makes sense to run the power wiring.\u200b Mixing wired and battery shades in one project is possible with Palladiom rollers, but it is rare, because the two can look different side by side.\u200b So, in practice, a project is usually all wired or all battery.\u200b And that decision has to be made before the walls close, so bring your Lutron dealer in early.",
+    "As always, I'm not a Lutron representative; these are my own views.\u200b This information is current as of December 2026, but it is likely to change.",
+    "So, to recap this episode.",
+    "You start with the treatment, which usually decides the family.",
+    "Then there are two separate choices, power and control.",
+    "Wireless shades still need power wiring; only battery shades need none.",
+    "And batteries are a last resort, so decide how much wall you will open before the walls close.",
+    "If you're planning a Lutron window covering project and want to talk it through, call 510-215-9600 or go to mclsinc.com.\u200b The Ketra showroom in Richmond is open by appointment.\u200b The number is also in the description.",
+    "Next time, we take a closer look at roller shades.",
+    "I'll see you then."
+  ].join("\n\n");
+  var SCRIPTS = { "1": DEFAULT, "2": EP2, "3": EP3, "4": EP4, "5": EP5, "6": EP6, "7": EP7, "8": EP8, "9": EP9, "10": EP10 };
 
   var $ = function (id) { return document.getElementById(id); };
   var script = $("script"), stage = $("stage"), textEl = $("text"), marker = $("marker"), count = $("count");
