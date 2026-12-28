@@ -143,7 +143,7 @@
     <textarea id="script" spellcheck="false" aria-label="Script text"></textarea>
     <div class="row">
       <button id="start" class="primary" type="button">Start prompter</button>
-      <label for="episode" class="pick">Load <select id="episode"><option value="1">Episode 1</option><option value="2">Episode 2</option><option value="3">Episode 3</option><option value="4">Episode 4</option><option value="5">Episode 5</option><option value="6">Episode 6</option><option value="7">Episode 7</option><option value="8">Episode 8</option><option value="9">Episode 9</option><option value="10">Episode 10</option></select></label>
+      <label for="episode" class="pick">Load <select id="episode"><option value="1">Episode 1</option><option value="2">Episode 2</option><option value="3">Episode 3</option><option value="4">Episode 4</option><option value="5">Episode 5</option><option value="6">Episode 6</option><option value="7">Episode 7</option><option value="8">Episode 8</option><option value="9">Episode 9</option><option value="10">Episode 10</option><option value="11">Episode 11</option></select></label>
       <button id="reset-script" type="button">Load script</button>
     </div>
     <div class="modes">
@@ -378,7 +378,26 @@
     "Next time, we take a closer look at roller shades.",
     "I'll see you then."
   ].join("\n\n");
-  var SCRIPTS = { "1": DEFAULT, "2": EP2, "3": EP3, "4": EP4, "5": EP5, "6": EP6, "7": EP7, "8": EP8, "9": EP9, "10": EP10 };
+  var EP11 = [
+    "What is actually inside an automated roller shade?\u200b Last time, we said every automated shade needs power and a control link.\u200b Today, we see where those go, and what the rest of the shade is made of.",
+    "I'm Ben from Marina Continental Light and Shade, and this is Episode 11 of Lutron, Explained.\u200b Last time, we looked at Lutron window coverings as a whole.\u200b Today, we take a closer look at the most popular one, the roller shade.",
+    "An automated roller shade has five main parts.\u200b First, the tube.\u200b The motor is inside the tube, so there is no separate motor to hide.\u200b Second, power and communications.\u200b Those are the two things from last time: power from batteries or low voltage wiring, and the control link, wired or wireless.\u200b Both connect at the shade.\u200b Third, two brackets, which hold the shade in place.\u200b Fourth, the fabric panel, one flat piece of fabric wound onto the tube.\u200b And fifth, the bottom bar, the bar at the bottom edge of the fabric.",
+    "The fabric panel is where you make the first choice.\u200b Sheer fabrics keep the view and soften the daylight.\u200b Translucent fabrics let light through, with more privacy.\u200b Blackout fabrics block the light.",
+    "The second choice is the top treatment, and it decides the family.\u200b With no top treatment at all, the tube is exposed.\u200b That is Palladiom, or Triathlon Select, which is part of the Triathlon family.\u200b With a selectable fascia, round or square, or a concealed pocket, that is Sivoia QS.\u200b And with a fixed fascia, that is Triathlon, which is essentially a cassette design.\u200b The family then sets the power and control options.",
+    "Then your dealer helps with the mounting.\u200b The options are inside mount, outside mount, trim mount, wall mount, and ceiling mount, and the right one depends on the window.",
+    "So, is it a blind, a shade, or a curtain?\u200b A shade.\u200b Blinds are rigid slats that tilt.\u200b Shades are one piece of fabric that raises and lowers.\u200b Curtains and drapes hang and slide side to side.\u200b A roller shade is the plainest example of a shade: one flat piece of fabric, no folds, no slats.\u200b Roman, honeycomb, and tensioned shades are shades too.\u200b Wood is a blind, and drapery is drapes.\u200b In everyday talk these words get swapped, even by manufacturers, but this is a good place to start.",
+    "One more word.\u200b In the trade, a roller shade is a hard treatment, because the manufacturer builds it, including the fabric panel, almost always in the manufacturer's own fabric.\u200b There is a second kind, soft treatments.\u200b These are Roman shades and drapery and we will get to those in a future episode.",
+    "As always, I'm not a Lutron representative; these are my own views.\u200b This information is current as of December 2026, but it is likely to change.",
+    "So, to recap this episode.",
+    "An automated roller shade is a tube with a motor inside, power and communications, two brackets, a fabric panel, and a bottom bar.",
+    "You choose the fabric first, then the top treatment, which decides the family.\u200b Your dealer helps with the mounting.",
+    "A roller shade is a shade, not a blind or a curtain.",
+    "And it is a hard treatment, built by the manufacturer.",
+    "If you're planning a Lutron window covering project and want to talk it through, call 510-215-9600 or go to mclsinc.com.\u200b The Ketra showroom in Richmond is open by appointment.\u200b The number is also in the description.",
+    "Next time, we look at the other hard treatments: honeycomb shades, horizontal sheer blinds, tensioned shades, and wood blinds.",
+    "I'll see you then."
+  ].join("\n\n");
+  var SCRIPTS = { "1": DEFAULT, "2": EP2, "3": EP3, "4": EP4, "5": EP5, "6": EP6, "7": EP7, "8": EP8, "9": EP9, "10": EP10, "11": EP11 };
 
   var $ = function (id) { return document.getElementById(id); };
   var script = $("script"), stage = $("stage"), textEl = $("text"), marker = $("marker"), count = $("count");
